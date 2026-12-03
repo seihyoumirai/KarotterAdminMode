@@ -1,0 +1,2 @@
+# KarotterAdminMode
+Karotterの管理者機能解放および有料機能や全バッジ付与などを行える拡張機能
